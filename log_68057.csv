@@ -1,0 +1,24 @@
+1764554945891,ghost,68057,Right Storage Room,,0,0,INIT,revenant
+1764554955258,ghost,68057,Right Storage Room,,1,0,IDLE,
+1764554955321,ghost,68057,Right Storage Room,,2,0,MOVE,Basement Hallway
+1764554955393,ghost,68057,Basement Hallway,,3,0,MOVE,Basement
+1764554955455,ghost,68057,Basement,,4,0,MOVE,Hallway
+1764554955516,ghost,68057,Hallway,,5,0,MOVE,Bathroom
+1764554955576,ghost,68057,Bathroom,,6,0,IDLE,
+1764554955665,ghost,68057,Bathroom,,0,0,MOVE,Hallway
+1764554955725,ghost,68057,Hallway,,0,0,IDLE,
+1764554955789,ghost,68057,Hallway,,1,0,EVIDENCE,orbs
+1764554955869,ghost,68057,Hallway,,0,0,EVIDENCE,temp
+1764554955948,ghost,68057,Hallway,,1,0,EVIDENCE,writing
+1764554956025,ghost,68057,Hallway,,0,0,MOVE,Kitchen
+1764554956172,ghost,68057,Kitchen,,1,0,MOVE,Garage
+1764554956258,ghost,68057,Garage,,2,0,MOVE,Utility Room
+1764554956367,ghost,68057,Utility Room,,3,0,EVIDENCE,writing
+1764554956410,ghost,68057,Utility Room,,4,0,IDLE,
+1764554956470,ghost,68057,Utility Room,,5,0,IDLE,
+1764554956502,ghost,68057,Utility Room,,6,0,IDLE,
+1764554956526,ghost,68057,Utility Room,,7,0,IDLE,
+1764554956553,ghost,68057,Utility Room,,8,0,MOVE,Garage
+1764554956568,ghost,68057,Garage,,9,0,IDLE,
+1764554956582,ghost,68057,Garage,,10,0,IDLE,
+1764554956611,ghost,68057,Garage,,11,0,IDLE,

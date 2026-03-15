@@ -1,0 +1,29 @@
+1764554953580,hunter,4,Van,radio,0,0,INIT,r
+1764554955311,hunter,4,Van,radio,1,0,MOVE,Hallway
+1764554955385,hunter,4,Hallway,radio,2,0,MOVE,Boy's Bedroom
+1764554955443,hunter,4,Boy's Bedroom,radio,3,0,MOVE,Hallway
+1764554955504,hunter,4,Hallway,radio,0,1,MOVE,Boy's Bedroom
+1764554955564,hunter,4,Boy's Bedroom,radio,1,1,MOVE,Hallway
+1764554955655,hunter,4,Hallway,radio,2,1,MOVE,Bathroom
+1764554955716,hunter,4,Bathroom,radio,3,1,MOVE,Hallway
+1764554955781,hunter,4,Hallway,radio,0,2,MOVE,Basement
+1764554955859,hunter,4,Basement,radio,1,2,MOVE,Hallway
+1764554955930,hunter,4,Hallway,radio,0,3,MOVE,Van
+1764554955940,hunter,4,,prints,0,3,SWAP,radio->prints
+1764554956015,hunter,4,Van,prints,1,3,MOVE,Hallway
+1764554956149,hunter,4,Hallway,prints,2,3,MOVE,Boy's Bedroom
+1764554956242,hunter,4,Boy's Bedroom,prints,3,3,MOVE,Hallway
+1764554956358,hunter,4,Hallway,prints,4,3,MOVE,Boy's Bedroom
+1764554956402,hunter,4,Boy's Bedroom,prints,5,3,MOVE,Hallway
+1764554956464,hunter,4,Hallway,prints,6,3,MOVE,Bathroom
+1764554956482,hunter,4,Bathroom,prints,7,3,RETURN_START,start
+1764554956491,hunter,4,Bathroom,prints,7,3,MOVE,Hallway
+1764554956509,hunter,4,Hallway,prints,8,3,RETURN_START,start
+1764554956517,hunter,4,Hallway,prints,8,3,MOVE,Boy's Bedroom
+1764554956534,hunter,4,Boy's Bedroom,prints,9,3,RETURN_START,start
+1764554956542,hunter,4,Boy's Bedroom,prints,9,3,MOVE,Hallway
+1764554956559,hunter,4,Hallway,prints,10,3,MOVE,Boy's Bedroom
+1764554956575,hunter,4,Boy's Bedroom,prints,11,3,MOVE,Hallway
+1764554956590,hunter,4,Hallway,prints,12,3,MOVE,Van
+1764554956597,hunter,4,Van,prints,12,3,RETURN_COMPLETE,complete
+1764554956604,hunter,4,Van,prints,12,3,EXIT,evidence

@@ -1,0 +1,24 @@
+1764554948967,hunter,2,Van,writing,0,0,INIT,w
+1764554955285,hunter,2,Van,writing,1,0,MOVE,Hallway
+1764554955354,hunter,2,Hallway,writing,2,0,MOVE,Bathroom
+1764554955422,hunter,2,Bathroom,writing,3,0,MOVE,Hallway
+1764554955469,hunter,2,Hallway,writing,0,1,MOVE,Basement
+1764554955537,hunter,2,Basement,writing,1,1,MOVE,Basement Hallway
+1764554955608,hunter,2,Basement Hallway,writing,2,1,MOVE,Right Storage Room
+1764554955685,hunter,2,Right Storage Room,writing,3,1,MOVE,Basement Hallway
+1764554955755,hunter,2,Basement Hallway,writing,4,1,MOVE,Left Storage Room
+1764554955823,hunter,2,Left Storage Room,writing,5,1,RETURN_START,start
+1764554955838,hunter,2,Left Storage Room,writing,5,1,MOVE,Basement Hallway
+1764554955891,hunter,2,Basement Hallway,writing,6,1,MOVE,Right Storage Room
+1764554955968,hunter,2,Right Storage Room,writing,7,1,MOVE,Basement Hallway
+1764554956083,hunter,2,Basement Hallway,writing,8,1,MOVE,Basement
+1764554956198,hunter,2,Basement,writing,9,1,RETURN_START,start
+1764554956220,hunter,2,Basement,writing,9,1,MOVE,Hallway
+1764554956292,hunter,2,Hallway,writing,10,1,EVIDENCE,writing
+1764554956302,hunter,2,Hallway,writing,10,1,RETURN_START,start
+1764554956309,hunter,2,Hallway,writing,10,1,MOVE,Bathroom
+1764554956385,hunter,2,Bathroom,writing,11,1,RETURN_START,start
+1764554956392,hunter,2,Bathroom,writing,11,1,MOVE,Hallway
+1764554956440,hunter,2,Hallway,writing,12,1,MOVE,Van
+1764554956450,hunter,2,Van,writing,12,1,RETURN_COMPLETE,complete
+1764554956456,hunter,2,Van,writing,12,1,EXIT,evidence

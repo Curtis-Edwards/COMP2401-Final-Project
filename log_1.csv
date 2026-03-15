@@ -1,0 +1,22 @@
+1764554947979,hunter,1,Van,temp,0,0,INIT,q
+1764554955275,hunter,1,Van,temp,1,0,MOVE,Hallway
+1764554955334,hunter,1,Hallway,temp,2,0,MOVE,Van
+1764554955345,hunter,1,,infrared,2,0,SWAP,temp->infrared
+1764554955407,hunter,1,Van,infrared,3,0,MOVE,Hallway
+1764554955462,hunter,1,Hallway,infrared,0,1,MOVE,Basement
+1764554955526,hunter,1,Basement,infrared,1,1,MOVE,Basement Hallway
+1764554955594,hunter,1,Basement Hallway,infrared,2,1,MOVE,Basement
+1764554955674,hunter,1,Basement,infrared,3,1,MOVE,Basement Hallway
+1764554955735,hunter,1,Basement Hallway,infrared,4,1,RETURN_START,start
+1764554955743,hunter,1,Basement Hallway,infrared,4,1,MOVE,Basement
+1764554955803,hunter,1,Basement,infrared,5,1,MOVE,Basement Hallway
+1764554955879,hunter,1,Basement Hallway,infrared,6,1,MOVE,Basement
+1764554955954,hunter,1,Basement,infrared,7,1,MOVE,Hallway
+1764554956041,hunter,1,Hallway,infrared,8,1,MOVE,Van
+1764554956061,hunter,1,Van,infrared,8,1,RETURN_COMPLETE,complete
+1764554956075,hunter,1,,radio,8,1,SWAP,infrared->radio
+1764554956189,hunter,1,Van,radio,9,1,MOVE,Hallway
+1764554956278,hunter,1,Hallway,radio,10,1,MOVE,Boy's Bedroom
+1764554956374,hunter,1,Boy's Bedroom,radio,11,1,MOVE,Hallway
+1764554956422,hunter,1,Hallway,radio,12,1,MOVE,Van
+1764554956431,hunter,1,Van,radio,12,1,EXIT,evidence
